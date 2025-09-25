@@ -1,6 +1,6 @@
-import { User } from "@/typs/user";
-import { Note } from "@/typs/note";
-import { RegisterRequest, LoginRequest, SessionResponse } from "@/typs/auth";
+import { User } from "@/types/user";
+import { Note } from "@/types/note";
+import { RegisterRequest, LoginRequest, SessionResponse } from "@/types/auth";
 import { cookies } from "next/headers";
 import { nextServer } from "./api";
 import { isAxiosError } from "axios";

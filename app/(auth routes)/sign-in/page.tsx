@@ -3,7 +3,7 @@
 import css from "./SignInPage.module.css";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { LoginRequest } from "@/typs/auth";
+import { LoginRequest } from "@/types/auth";
 import { loginClient } from "@/lib/api/clientApi";
 import { AxiosError } from "axios";
 import { useAuthStore } from "@/lib/store/authStore";

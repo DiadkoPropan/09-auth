@@ -1,5 +1,5 @@
 import css from "./NoteList.module.css";
-import type { Note } from "../../typs/note";
+import type { Note } from "../../types/note";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import Loader from "@/app/loading";
 import Link from "next/link";

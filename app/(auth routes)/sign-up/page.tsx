@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import css from "./SignUpPage.module.css";
 import { useState } from "react";
-import { RegisterRequest } from "@/typs/auth";
+import { RegisterRequest } from "@/types/auth";
 import { registerClient } from "@/lib/api/clientApi";
 import { AxiosError } from "axios";
 import { useAuthStore } from "@/lib/store/authStore";

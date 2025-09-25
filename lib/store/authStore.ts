@@ -1,6 +1,6 @@
 "use client";
 import { create } from "zustand";
-import { User } from "@/typs/user";
+import { User } from "@/types/user";
 
 interface AuthState {
   user: User | null;

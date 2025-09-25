@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import css from "./profilePage.module.css";
 import Link from "next/link";
 import Image from "next/image";
-import { User } from "@/typs/user";
+import { User } from "@/types/user";
 import { getUserProfile } from "@/lib/api/serverApi";
 
 export const metadata: Metadata = {

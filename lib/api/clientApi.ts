@@ -1,8 +1,8 @@
 "use client";
 
-import { Note } from "@/typs/note";
-import { User } from "@/typs/user";
-import { RegisterRequest, LoginRequest } from "@/typs/auth";
+import { Note } from "@/types/note";
+import { User } from "@/types/user";
+import { RegisterRequest, LoginRequest } from "@/types/auth";
 import { nextServer } from "./api";
 import { isAxiosError } from "axios";
 
